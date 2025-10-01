@@ -1,0 +1,9 @@
+<aside class="category-nav">
+  <strong>Categories</strong>
+  <ul>
+    {% assign cats = site.products | map: 'category' | uniq | sort %}
+    {% for c in cats %}
+      <li><a href="{{ '/category/' | append: c | append: '/' | relative_url }}">{{ c | capitalize }}</a></li>
+    {% endfor %}
+  </ul>
+</aside>

@@ -1,0 +1,5 @@
+<ul class="footer-nav">
+  {% for item in site.data.nav.footer %}
+    <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+  {% endfor %}
+</ul>

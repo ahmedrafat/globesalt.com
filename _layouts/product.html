@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<article class="product">
+  {% include category-nav.html %}
+  <header>
+    <h1>{{ page.title }}</h1>
+    <div class="badges">
+      {% if page.category %}<span class="badge">{{ page.category | capitalize }}</span>{% endif %}
+      {% if page.iodized %}<span class="badge">Iodized</span>{% endif %}
+      {% if page.anti_caking %}<span class="badge">Anti-caking: {{ page.anti_caking }}</span>{% endif %}
+    </div>
+  
+    <p class="lang-meta">{% if page.lang == 'ar' %}العربية{% else %}English{% endif %}</p>
+  </header>
+
+
+  <ul class="specs">
+    {% if page.purity %}<li><strong>Purity:</strong> {{ page.purity }}</li>{% endif %}
+    {% if page.moisture %}<li><strong>Moisture:</strong> {{ page.moisture }}</li>{% endif %}
+    {% if page.size %}<li><strong>Grain Size:</strong> {{ page.size }}</li>{% endif %}
+    {% if page.packaging %}<li><strong>Packaging:</strong> {{ page.packaging }}</li>{% endif %}
+    {% if page.source %}<li><strong>Source:</strong> {{ page.source }}</li>{% endif %}
+  
+    {% if page.regions %}<li><strong>Regions:</strong> {{ page.regions | join: ', ' }}</li>{% endif %}
+  </ul>
+
+
+  <div class="product-body">
+    {{ content }}
+  </div>
+
+  {% if page.downloads %}
+  <section class="downloads">
+    <h3>Downloads</h3>
+    <ul>
+      {% for d in page.downloads %}
+      <li><a href="{{ d.url | relative_url }}" download>{{ d.label }}</a></li>
+      {% endfor %}
+    
+    {% if page.regions %}<li><strong>Regions:</strong> {{ page.regions | join: ', ' }}</li>{% endif %}
+  </ul>
+
+  </section>
+  {% endif %}
+
+  <section class="rfq-cta">
+    <a class="btn" href="{{ '/contact/' | relative_url }}?product={{ page.handle | default: page.title | url_encode }}">Request a Quote</a>
+  </section>
+</article>
+

@@ -1,0 +1,20 @@
+main:
+  - title: "Products"
+    url: /products/
+  - title: "Applications"
+    url: /applications/
+  - title: "Quality"
+    url: /quality/
+  - title: "Specs"
+    url: /specs/
+  - title: "News"
+    url: /news/
+  - title: "Dealers"
+    url: /dealers/
+  - title: "Contact"
+    url: /contact/
+footer:
+  - title: "Privacy"
+    url: /privacy/
+  - title: "Terms"
+    url: /terms/

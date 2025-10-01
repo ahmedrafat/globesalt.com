@@ -1,0 +1,18 @@
+- name: GlobeSalt EU Hub
+  lat: 51.5074
+  lng: -0.1278
+  address: London, UK
+  email: eu@globesalt.com
+  phone: "+44 20 0000 0000"
+- name: GlobeSalt NA Hub
+  lat: 41.8781
+  lng: -87.6298
+  address: Chicago, USA
+  email: na@globesalt.com
+  phone: "+1 312 000 0000"
+- name: GlobeSalt GCC Hub
+  lat: 25.276987
+  lng: 55.296249
+  address: Dubai, UAE
+  email: gcc@globesalt.com
+  phone: "+971 4 000 0000"

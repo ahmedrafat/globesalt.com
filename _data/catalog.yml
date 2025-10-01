@@ -1,0 +1,278 @@
+products:
+- handle: deicing-0-4-std
+  title: De-icing 0–4 mm (Standard)
+  category: de-icing
+  purity: ≥ 97% (custom up to 99.5%)
+  moisture: '0.5% – 2.5% (variants: 0.5%, 1.0%, 1.5%, 2.5%)'
+  sizes:
+  - 0–4 mm
+  packaging:
+  - Bulk
+  - Jumbo 1000–1300 kg
+  - 25 kg PP
+  - 25 kg PE
+  - 25 kg over pallet
+  source: Sea or Rock/Lake
+  anti_caking: Optional 30–120 ppm
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/deicing-0-4-std.pdf
+  - label: SDS (PDF)
+    url: /downloads/sds/common-salt-sds.pdf
+- handle: deicing-0-8-std
+  title: De-icing 0–8 mm (Mixed)
+  category: de-icing
+  purity: ≥ 97%
+  moisture: '0.5% – 2.5% (variants: 0.5%, 1.0%, 1.5%, 2.5%)'
+  sizes:
+  - 0–8 mm
+  packaging:
+  - Bulk
+  - Jumbo 1000–1300 kg
+  - 25 kg PP
+  - 25 kg PE
+  - 25 kg over pallet
+  source: Sea or Rock/Lake
+  anti_caking: Optional 30–120 ppm
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/deicing-0-8-std.pdf
+- handle: deicing-4-10-silo
+  title: De-icing 4–10 mm (Silo Grade)
+  category: de-icing
+  purity: ≥ 97%
+  moisture: '0.5% – 2.0% (variants: 0.5%, 1.0%, 1.5%, 2.0%)'
+  sizes:
+  - 4–10 mm
+  packaging:
+  - Bulk
+  - Jumbo 1000–1300 kg
+  - 25 kg PP
+  - 25 kg over pallet
+  source: Sea or Rock/Lake
+  anti_caking: Optional 30–120 ppm
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/deicing-4-10-silo.pdf
+- handle: industrial-02-08
+  title: Industrial Fine 0.2–0.8 mm
+  category: industrial
+  purity: ≥ 99.0%
+  moisture: '0.1% – 0.5% (variants: 0.1%, 0.2%, 0.3%, 0.5%)'
+  sizes:
+  - 0.2–0.8 mm
+  packaging:
+  - 25 kg PP
+  - 25 kg PE
+  - Jumbo 1000–1300 kg
+  source: Refinery / Washed rock/sea
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/industrial-02-08.pdf
+- handle: industrial-02-12
+  title: Industrial Fine 0.2–1.2 mm
+  category: industrial
+  purity: ≥ 99.0%
+  moisture: '0.1% – 0.5% (variants: 0.1%, 0.2%, 0.3%, 0.5%)'
+  sizes:
+  - 0.2–1.2 mm
+  packaging:
+  - 25 kg PP
+  - 25 kg PE
+  - Jumbo 1000–1300 kg
+  source: Refinery / Washed rock/sea
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/industrial-02-12.pdf
+- handle: industrial-pdv-993
+  title: Industrial PDV (≥ 99.3%)
+  category: industrial
+  purity: ≥ 99.3%
+  moisture: 0.1% – 0.3%
+  sizes:
+  - PDV
+  packaging:
+  - 25 kg PP
+  - 25 kg PE
+  - Jumbo 1000–1300 kg
+  source: Refinery / Trade
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/industrial-pdv-993.pdf
+- handle: food-pdv
+  title: Refined Food Salt — PDV
+  category: food
+  purity: ≥ 99.0%
+  moisture: 0.1% – 0.3%
+  sizes:
+  - PDV
+  packaging:
+  - 1 kg PE
+  - 25 kg PP
+  - 25 kg PE
+  - 50 kg PP
+  source: Refineries
+  iodized: Optional
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/food-pdv.pdf
+- handle: food-fine
+  title: Refined Food Salt — Fine
+  category: food
+  purity: ≥ 99.0%
+  moisture: 0.1% – 0.3%
+  sizes:
+  - Fine
+  packaging:
+  - 1 kg PE
+  - 25 kg PP
+  - 25 kg PE
+  - 50 kg PP
+  source: Refineries
+  iodized: Optional
+- handle: food-extra-fine
+  title: Refined Food Salt — Extra Fine
+  category: food
+  purity: ≥ 99.0%
+  moisture: 0.1% – 0.3%
+  sizes:
+  - Extra Fine
+  packaging:
+  - 1 kg PE
+  - 25 kg PP
+  - 25 kg PE
+  - 50 kg PP
+  source: Refineries
+  iodized: Optional
+- handle: feed-0-4
+  title: Feed Salt 0–4 mm
+  category: feed
+  purity: ≥ 97%
+  moisture: 0.5% – 2.5%
+  sizes:
+  - 0–4 mm
+  packaging:
+  - 25 kg PP
+  - Jumbo 1000–1300 kg
+  source: Rock/Lake
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/feed-0-4.pdf
+- handle: vacuum-997
+  title: Vacuum Salt 99.7% Min
+  category: vacuum
+  purity: ≥ 99.7%
+  moisture: < 0.2%
+  sizes:
+  - PDV
+  packaging:
+  - 25 kg PE
+  - Jumbo 1000–1300 kg
+  source: Partner plants
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/vacuum-997.pdf
+- handle: tablets-25x15
+  title: Water Softening Tablets 25×15 mm
+  category: tablets
+  purity: ≥ 99.5%
+  moisture: ≤ 0.3%
+  sizes:
+  - 25×15 mm
+  packaging:
+  - 10 kg PE
+  - 25 kg PE
+  source: Partner plants
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/tablets-25x15.pdf
+- handle: deicing-0-5-eu
+  title: De-icing 0–5 mm — EU/UK Road Salt
+  ar_title: ملح إذابة الجليد 0–5 مم — مواصفة الاتحاد الأوروبي/المملكة المتحدة
+  category: de-icing
+  purity: ≥ 97% (EN-equivalent)
+  moisture: 0.5% – 2.5%
+  sizes:
+  - 0–5 mm
+  packaging:
+  - Bulk
+  - Jumbo 1000–1300 kg
+  - 25 kg PP
+  source: Sea or Rock/Lake
+  anti_caking: Optional 30–120 ppm
+  regions:
+  - EU
+  - UK
+  notes: Aligned to common EU/UK road salt curves for municipal use.
+  ar_notes: متوافق مع منحنيات الملح الشائعة للطرق في الاتحاد الأوروبي والمملكة المتحدة
+    للاستخدام البلدي.
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/deicing-0-5-eu.pdf
+  compliance:
+    EU/UK:
+    - Aligned with common municipal de-icing curves (~0–5 mm).
+    - 'Reference: BS 3247 guidelines for salt for spreading on highways (informational).'
+  ar_compliance:
+    EU/UK:
+    - متوافق مع منحنيات إذابة الجليد البلدية (~0–5 مم).
+    - 'مرجع: إرشادات BS 3247 لملح الطرق (للمعلومة).'
+- handle: deicing-dot-na
+  title: De-icing (DOT NA) — Mixed Curve
+  ar_title: ملح إذابة الجليد (DOT أمريكا الشمالية) — منحنى مختلط
+  category: de-icing
+  purity: ≥ 96% (typical)
+  moisture: 0.5% – 2.0%
+  sizes:
+  - 0–6 mm (DOT mix)
+  packaging:
+  - Bulk
+  - Jumbo 1000–1300 kg
+  source: Rock/Lake or Sea
+  anti_caking: Optional 30–120 ppm
+  regions:
+  - US
+  - Canada
+  notes: Typical state DOT mix targeting spreader performance and anti-caking stability.
+  ar_notes: خليط DOT شائع يستهدف أداء الناثرات وثبات مضاد التكتل.
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/deicing-dot-na.pdf
+  compliance:
+    US/Canada:
+    - Typical DOT-style gradation for road salt blends.
+    - Additives/anti-caking levels per contract.
+  ar_compliance:
+    US/Canada:
+    - تدرج شائع على نمط DOT لخلطات ملح الطرق.
+    - مستويات المضافات/مضاد التكتل حسب العقد.
+- handle: food-pdv-gcc
+  title: Food Salt PDV — GCC Labeling
+  ar_title: ملح غذائي PDV — ملصقات مجلس التعاون
+  category: food
+  purity: ≥ 99.0%
+  moisture: 0.1% – 0.3%
+  sizes:
+  - PDV
+  packaging:
+  - 1 kg PE (AR/EN)
+  - 25 kg PP (AR/EN)
+  - 50 kg PP (AR/EN)
+  source: Refineries
+  iodized: Optional (per market)
+  regions:
+  - GCC
+  - MENA
+  notes: Dual-language packaging (AR/EN) and nutrition labeling per GCC market norms.
+  ar_notes: تعبئة ثنائية اللغة (عربي/إنجليزي) وبطاقات غذائية وفق أسواق مجلس التعاون.
+  downloads:
+  - label: TDS (PDF)
+    url: /downloads/tds/food-pdv-gcc.pdf
+  compliance:
+    GCC:
+    - Dual-language labeling (AR/EN) typical for GCC.
+    - Iodization optional per market; follow local nutrition panels.
+  ar_compliance:
+    GCC:
+    - وسم ثنائي اللغة (عربي/إنجليزي) شائع في دول مجلس التعاون.
+    - اليود اختياري حسب السوق؛ اتبع بطاقات التغذية المحلية.

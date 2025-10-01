@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>TDS — {{ item.title }}</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    h1 { font-size: 22px; margin: 0 0 10px; }
+    h2 { font-size: 16px; margin: 18px 0 6px; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { border: 1px solid #ddd; padding: 8px; font-size: 12px; }
+    .muted { color: #666; font-size: 11px; }
+  </style>
+</head>
+<body>
+  <h1>Technical Data Sheet</h1>
+  <p class="muted">Generated for {{ item.title }} — {{ lang|upper }}</p>
+
+  <h2>Key Properties</h2>
+  <table>
+    <tr><th>Category</th><td>{{ item.category }}</td></tr>
+    <tr><th>Purity</th><td>{{ item.purity }}</td></tr>
+    <tr><th>Moisture</th><td>{{ item.moisture }}</td></tr>
+    <tr><th>Grain Size</th><td>{{ item.size or (item.sizes|join(', ')) }}</td></tr>
+    <tr><th>Packaging</th><td>{{ (item.packaging or [])|join(', ') }}</td></tr>
+    <tr><th>Source</th><td>{{ item.source }}</td></tr>
+    {% if item.regions %}<tr><th>Regions</th><td>{{ item.regions|join(', ') }}</td></tr>{% endif %}
+  </table>
+
+  {% if item.notes %}
+  <h2>Notes</h2>
+  <p>{{ item.notes }}</p>
+  {% endif %}
+
+  {% if item.compliance %}
+  <h2>Compliance / Notes by Region</h2>
+  <ul>
+    {% for region, lines in item.compliance.items() %}
+      <li><strong>{{ region }}</strong>
+        <ul>
+          {% for line in lines %}<li>{{ line }}</li>{% endfor %}
+        </ul>
+      </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <p class="muted">Indicative specs. Final product parameters per contract and COA.</p>
+</body>
+</html>

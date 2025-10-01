@@ -1,0 +1,17 @@
+<nav class="breadcrumbs">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  {% if page.url contains '/products/' %}
+    &raquo; <a href="{{ '/products/' | relative_url }}">Products</a>
+    {% if page.category %}
+      &raquo; <a href="{{ '/category/' | append: page.category | append: '/' | relative_url }}">{{ page.category | capitalize }}</a>
+    {% endif %}
+    {% if page.title %}&raquo; <span>{{ page.title }}</span>{% endif %}
+  {% elsif page.url contains '/regions/' %}
+    &raquo; <a href="{{ '/regions/' | relative_url }}">Regions</a>
+    {% assign parts = page.url | split: '/' %}
+    {% if parts.size > 3 %}&raquo; <span>{{ parts[2] | replace: '-', ' ' | upcase }}</span>{% endif %}
+    {% if page.title %}&raquo; <span>{{ page.title }}</span>{% endif %}
+  {% else %}
+    {% if page.title %}&raquo; <span>{{ page.title }}</span>{% endif %}
+  {% endif %}
+</nav>

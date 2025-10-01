@@ -1,0 +1,67 @@
+<form id="rfq-form" method="POST" class="rfq-form">
+  <!-- If you use Formspree, put your form ID in _config.yml (formspree_id). -->
+  <input type="hidden" name="_subject" value="RFQ from GlobeSalt website">
+  <input type="hidden" name="product" id="rfq-product" value="">
+  <div class="grid">
+    <label>Full Name
+      <input type="text" name="name" required>
+    </label>
+    <label>Company
+      <input type="text" name="company" required>
+    </label>
+    <label>Email
+      <input type="email" name="email" required>
+    </label>
+    <label>Phone / WhatsApp
+      <input type="text" name="phone">
+    </label>
+    <label>Destination (Port / City)
+      <input type="text" name="destination">
+    </label>
+    <label>Incoterms
+      <input type="text" name="incoterms" placeholder="FOB, CIF, DAP...">
+    </label>
+    <label>Packaging
+      <input type="text" name="packaging" placeholder="Bulk, Jumbo, 25 kg PP/PE">
+    </label>
+    <label>Estimated Volume
+      <input type="text" name="volume" placeholder="e.g., 2000 t/month">
+    </label>
+  </div>
+  <label>Message / Notes
+    <textarea name="message" rows="5" placeholder="Specs, sizes, purity/moisture limits, delivery window..."></textarea>
+  </label>
+  <div class="actions">
+    <button type="submit" class="btn">Send RFQ</button>
+  </div>
+</form>
+<script>
+(function(){
+  // Put product handle from ?product= into the hidden field
+  const params = new URLSearchParams(window.location.search);
+  const prod = params.get("product");
+  if (prod) document.getElementById("rfq-product").value = prod;
+
+  const form = document.getElementById('rfq-form');
+  form.addEventListener('submit', function(e){
+    const formspree = "{{ site.formspree_id | default: '' }}";
+    if (formspree) {
+      form.action = "https://formspree.io/f/" + formspree;
+      return; // let normal POST happen
+    }
+    // Fallback: mailto if no Formspree configured
+    e.preventDefault();
+    const to = "{{ site.contact_email | default: 'sales@globesalt.com' }}";
+    const fields = new FormData(form);
+    const body = Array.from(fields.entries()).map(([k,v])=> k + ": " + v).join("\n");
+    window.location.href = "mailto:" + to + "?subject=" + encodeURIComponent("RFQ from GlobeSalt website") + "&body=" + encodeURIComponent(body);
+  });
+})();
+</script>
+<style>
+.rfq-form .grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+.rfq-form label { display:flex; flex-direction:column; gap:6px; font-size:14px; }
+.rfq-form input, .rfq-form textarea { padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.1); background:#0f141a; color:#fff; }
+.rfq-form .actions { margin-top: 14px; }
+@media (max-width:860px){ .rfq-form .grid { grid-template-columns: 1fr; } }
+</style>

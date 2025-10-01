@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}" dir="{% if page.lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include head-custom.html %}
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="GlobeSalt Logo" class="logo">
+        <span>GlobeSalt</span>
+      </a>
+      {% include nav.html %}
+      {% include lang-switcher.html %}
+    </div>
+  </header>
+  <main class="container">
+    {% include breadcrumbs.html %}{{ content }}</main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>GlobeSalt</h4><p>Global salt solutions for every application.</p></div>
+        <div>{% include footer-nav.html %}</div>
+        <div class="footer-meta"><p>&copy; {{ site.time | date: "%Y" }} GlobeSalt — All rights reserved.</p></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

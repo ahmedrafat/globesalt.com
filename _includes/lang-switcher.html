@@ -1,0 +1,8 @@
+<div class="lang-switcher">
+  {% assign current = page.url %}
+  {% if page.lang == 'ar' %}
+    <a href="{{ current | remove_first: '/ar' | replace: '//','/' | relative_url }}">English</a>
+  {% else %}
+    <a href="{{ '/ar' | append: current | replace: '//','/' | relative_url }}">العربية</a>
+  {% endif %}
+</div>

@@ -1,0 +1,30 @@
+title: GlobeSalt
+description: "Global salt solutions — de-icing, food, feed, industrial, vacuum, and tablets."
+url: "https://globesalt.com"
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-redirect-from
+collections:
+  products:
+    output: true
+    permalink: /products/:name/
+  categories:
+    output: true
+    permalink: /category/:name/
+defaults:
+  - scope: {path: "", type: "posts"}
+    values: {layout: "post"}
+  - scope: {path: "", type: "products"}
+    values: {layout: "product"}
+  - scope: {path: "", type: "categories"}
+    values: {layout: "category"}
+markdown: kramdown
+kramdown:
+  input: GFM
+
+contact_email: sales@globesalt.com
+formspree_id: ""  # set to your Formspree form ID to enable POST
